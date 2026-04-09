@@ -26,7 +26,7 @@ export const Hero = () => {
         ease: [0.33, 1, 0.68, 1],
       },
     },
-  }
+  } as const
 
   const socialLinks = ['Facebook', 'Twitter', 'Instagram', 'LinkedIn']
 

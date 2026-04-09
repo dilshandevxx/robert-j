@@ -29,7 +29,7 @@ const awardStats = [
   {
     logo: 'fwa',
     name: 'the FWA',
-    count: 07,
+    count: 7,
     items: [
       { label: 'FWA of the Day', value: '07' },
     ]

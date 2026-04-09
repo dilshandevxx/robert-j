@@ -41,11 +41,12 @@ body {
 }
 
 .rotating-btn {
-  @apply relative w-32 h-32 flex items-center justify-center rounded-full border border-white/20 hover:border-white transition-colors duration-500;
+  @apply relative w-32 h-32 flex items-center justify-center rounded-full border border-white/20 transition-colors duration-500 hover:border-white;
 }
 
 .rotating-text {
-  @apply absolute inset-0 animate-spin-slow;
+  @apply absolute inset-0;
+  animation: spin-slow 10s linear infinite;
 }
 
 @keyframes spin-slow {
